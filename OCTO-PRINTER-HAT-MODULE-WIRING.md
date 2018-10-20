@@ -3,4 +3,4 @@
 ![ocoto printer external relay](https://user-images.githubusercontent.com/11598835/47257661-8cc57300-d4cb-11e8-8879-f75fea641abb.png)
 
 ![psu-wring01](https://user-images.githubusercontent.com/11598835/47257800-25102780-d4cd-11e8-8ddb-3194c296a332.png)
-![psu-wring03](https://user-images.githubusercontent.com/11598835/47257801-25102780-d4cd-11e8-8319-0aa8ffcbadd7.png)
+![psu-wring03](https://user-images.githubusercontent.com/11598835/47257846-f34b9080-d4cd-11e8-915f-ca6862bd49bc.png)
