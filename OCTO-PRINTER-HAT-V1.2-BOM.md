@@ -1,7 +1,9 @@
 # **OCTO PRINTER HAT V1.2 BOM**						
 ![bom](https://user-images.githubusercontent.com/11598835/47249348-6234d500-d44d-11e8-8665-7776e778abba.png)
-PART LIST LINK
-F1(PTC FUSE)
+
+## PART LIST LINK
+
+**F1(PTC FUSE)**<br>
 http://www.littelfuse.com/products/resettable-ptcs/surface-mount/1812l/1812l110_33.aspx
 
 **L1 (POWER INDUCTOR)**<br>
