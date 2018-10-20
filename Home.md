@@ -205,23 +205,14 @@ sudo mv webcam-streamer /usr/local/bin/
 sudo nano ~/.octoprint/config.yaml
 
 `system:`
-
   `actions:`
-  
   `- action: streamon`
-  
     `command: sudo /usr/local/bin/webcam-streamer start`
-    
     `confirm: false`
-    
     `name: Start video stream`
-    
   `- action: streamoff`
-  
     `command: sudo /usr/local/bin/webcam-streamer stop`
-    
     `confirm: false`
-    
     `name: Stop video stream`
     
 ![cam03](https://user-images.githubusercontent.com/11598835/47196496-c303d500-d39b-11e8-927a-436d0f93e258.png)
