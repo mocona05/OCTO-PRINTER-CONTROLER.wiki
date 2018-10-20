@@ -80,7 +80,7 @@ _wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz_<br>
 
 _tar xvf LCD-show-180817.tar.gz_<br>
 _cd LCD-show/_<br>
-_chmod 777 LCD35-show _<br>
+_chmod 777 LCD35-show_<br>
 _./LCD35-show_<br>
 
 
@@ -107,7 +107,7 @@ _sudo apt-get install chromium-browser_
 https://www.raspberrypi.org/forums/viewtopic.php?t=163316
 
 _sudo nano ~/.config/lxsession/LXDE-pi/autostart_<br>
-_sudo -u pi chromium-browser --kiosk --incognito http://127.0.0.1 & _
+_sudo -u pi chromium-browser --kiosk --incognito http://127.0.0.1 &_<br>
 
 ![consol2](https://user-images.githubusercontent.com/11598835/47189410-5bd42980-d377-11e8-8e6b-21ce026a0bf3.png)
 
