@@ -5,8 +5,11 @@ Welcome to the OCTO-PRINTER-HAT MODULE wiki!
 
 
 **1. DC 7~30V INPUT(DC12V or DC24V, 5V 4A OUT**
+
 **2. POWER SUPPLY UNIT CONTROL( EXTERNAL RELAY CONTROL 12V or 24V Relay)**
+
 **3. RGB LED STRIP CONTROL**
+
 **4. Raspberry SPI INTERFACE TFT-LCD & TOUCH SUPPORT**
 
 
@@ -25,6 +28,7 @@ LCD module Pi TFT 3.5 inch (320*480) Touchscreen Display Module
 
 
 **TOUCH GHI SETTING**
+
 OCTO PRINTER IMAGE DOWN LOAD
 https://octoprint.org/download/
 
@@ -34,18 +38,22 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=131489
 https://www.raspberrypi.org/forums/viewtopic.php?p=890408#p890408
 
 **RASPBERRY PI FIRMWARE UPDATE**
+
 sudo rpi-update
 
 **RASPBERRY PI UPDATE**
+
 sudo apt-get update 
 sudo apt-get upgrade
 
 **RASPBERRY PI XWINDOWS INSTALL**
+
 sudo apt-get install --no-install-recommends xserver-xorg
 sudo apt-get install --no-install-recommends xinit
 sudo apt-get install raspberrypi-ui-mods
 
 **xwindos auto login & Pi camera setting**
+
 sudo raspi-config
 3.Boot-option -> B1 Desktop /CLI -> B4 Desktop Autologin
 
@@ -85,6 +93,7 @@ sudo apt-get install xinput-calibrator
 
 
 **CHROMIUM INSTALL**
+
 sudo apt-get install unclutter
 sudo apt-get install xdotool
 
@@ -94,6 +103,7 @@ https://raspberrypi.stackexchange.com/questions/374/how-do-i-install-google-chro
 sudo apt-get install chromium-browser
 
 **CHROMIUM AUTO START SETTING**
+
 https://www.raspberrypi.org/forums/viewtopic.php?t=163316
 
 sudo nano ~/.config/lxsession/LXDE-pi/autostart
