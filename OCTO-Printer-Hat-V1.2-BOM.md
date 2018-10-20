@@ -1,5 +1,5 @@
 			
-![bom](https://user-images.githubusercontent.com/11598835/47249739-4849c100-d452-11e8-8a58-1eadb2885b17.png)
+![bom](https://user-images.githubusercontent.com/11598835/47249760-7c24e680-d452-11e8-88dd-a92c8ae6c268.png)
 
 ![v1 2_sch](https://user-images.githubusercontent.com/11598835/46899833-a0714800-ced3-11e8-9eae-bbafdd31d3e1.png)
 
