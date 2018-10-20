@@ -95,7 +95,7 @@ _sudo apt-get install xinput-calibrator_
 **CHROMIUM INSTALL**
 
 _sudo apt-get install unclutter_<br>
-_sudo apt-get install xdotool_
+_sudo apt-get install xdotool_<br>
 
 https://raspberrypi.stackexchange.com/questions/374/how-do-i-install-google-chrome
 
