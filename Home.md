@@ -39,22 +39,22 @@ https://www.raspberrypi.org/forums/viewtopic.php?p=890408#p890408
 
 **RASPBERRY PI FIRMWARE UPDATE**
 
-_sudo rpi-update_
+`_sudo rpi-update_`
 
 **RASPBERRY PI UPDATE**
 
-_sudo apt-get update<br>_
-_sudo apt-get upgrade_<br>
+`_sudo apt-get update<br>_`
+`_sudo apt-get upgrade_<br>`
 
 **RASPBERRY PI XWINDOWS INSTALL**
 
-_sudo apt-get install --no-install-recommends xserver-xorg_<br>
-_sudo apt-get install --no-install-recommends xinit_<br>
-_sudo apt-get install raspberrypi-ui-mods_<br>
+`_sudo apt-get install --no-install-recommends xserver-xorg_<br>`
+`_sudo apt-get install --no-install-recommends xinit_<br>`
+`_sudo apt-get install raspberrypi-ui-mods_<br>`
 
 **xwindos auto login & Pi camera setting**
 
-_sudo raspi-config_<br>
+`_sudo raspi-config_<br>`
 3.Boot-option -> B1 Desktop /CLI -> B4 Desktop Autologin
 
 ![rpi-set01](https://user-images.githubusercontent.com/11598835/46899945-6f921280-ced5-11e8-8733-9a8a2dda06f3.png)
@@ -72,35 +72,35 @@ Pi CAMERA SETUP (Raspberry pi camera used)
 https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)#Method_1._Driver_installation
 
 
-_wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz_<br>
+`_wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz_<br>`
 
 ![consol1](https://user-images.githubusercontent.com/11598835/47189407-5971cf80-d377-11e8-8412-d9e97af0ed27.png)
 
 **DRIVER extractor**
 
-_tar xvf LCD-show-180817.tar.gz_<br>
-_cd LCD-show/_<br>
-_chmod 777 LCD35-show_<br>
-_./LCD35-show_<br>
+`_tar xvf LCD-show-180817.tar.gz_<br>`
+`_cd LCD-show/_<br>`
+`_chmod 777 LCD35-show_<br>`
+`_./LCD35-show_<br>`
 
 
 **HDMI & TOUCH DRIVER INSTALL**
 
 https://www.raspberrypi.org/forums/viewtopic.php?t=175616
 
-_sudo apt-get install xinput-calibrator_
+`_sudo apt-get install xinput-calibrator_`
 
 
 
 **CHROMIUM INSTALL**
 
-_sudo apt-get install unclutter_<br>
-_sudo apt-get install xdotool_<br>
+`_sudo apt-get install unclutter_<br>`
+`_sudo apt-get install xdotool_<br>`
 
 https://raspberrypi.stackexchange.com/questions/374/how-do-i-install-google-chrome
 
 
-_sudo apt-get install chromium-browser_
+`_sudo apt-get install chromium-browser_`
 
 **CHROMIUM AUTO START SETTING**
 
