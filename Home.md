@@ -115,6 +115,8 @@ sudo -u pi chromium-browser --kiosk --incognito http://127.0.0.1 &
 sudo reboot
 
 
+connect at http://<your Raspberry pi's IP>
+
 **PSU Control Plug In Setup**
 
 ![gui01](https://user-images.githubusercontent.com/11598835/47196493-c26b3e80-d39b-11e8-9354-e4c18304e3d4.png)
