@@ -4,4 +4,3 @@
 
 ![psu-wring01](https://user-images.githubusercontent.com/11598835/47257800-25102780-d4cd-11e8-8ddb-3194c296a332.png)
 ![psu-wring03](https://user-images.githubusercontent.com/11598835/47257801-25102780-d4cd-11e8-8319-0aa8ffcbadd7.png)
-![psu-wring02](https://user-images.githubusercontent.com/11598835/47257802-25a8be00-d4cd-11e8-94df-f01341845e66.png)
