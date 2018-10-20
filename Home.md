@@ -44,17 +44,17 @@ _sudo rpi-update_
 **RASPBERRY PI UPDATE**
 
 _sudo apt-get update<br>_
-_sudo apt-get upgrade_
+_sudo apt-get upgrade_<br>
 
 **RASPBERRY PI XWINDOWS INSTALL**
 
-_sudo apt-get install --no-install-recommends xserver-xorg_
-_sudo apt-get install --no-install-recommends xinit_
-_sudo apt-get install raspberrypi-ui-mods_
+_sudo apt-get install --no-install-recommends xserver-xorg_<br>
+_sudo apt-get install --no-install-recommends xinit_<br>
+_sudo apt-get install raspberrypi-ui-mods_<br>
 
 **xwindos auto login & Pi camera setting**
 
-_sudo raspi-config_
+_sudo raspi-config_<br>
 3.Boot-option -> B1 Desktop /CLI -> B4 Desktop Autologin
 
 ![rpi-set01](https://user-images.githubusercontent.com/11598835/46899945-6f921280-ced5-11e8-8733-9a8a2dda06f3.png)
@@ -72,7 +72,7 @@ Pi CAMERA SETUP (Raspberry pi camera used)
 https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)#Method_1._Driver_installation
 
 
-_wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz_
+_wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz_<br>
 
 ![consol1](https://user-images.githubusercontent.com/11598835/47189407-5971cf80-d377-11e8-8412-d9e97af0ed27.png)
 
