@@ -156,7 +156,7 @@ _sudo usermod -a -G video pi_<br>
 (to allow user access to a device video, it is necessary to add it to the appropriate group)
 
 _sudo make install_<br>
-_cd ~_<br>
+_cd ~<br>_
 _sudo nano webcam-streamer_<br>
 
 `#!/bin/bash`<br>
