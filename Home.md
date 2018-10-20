@@ -43,7 +43,7 @@ sudo rpi-update
 
 **RASPBERRY PI UPDATE**
 
-sudo apt-get update
+sudo apt-get update<br>
 sudo apt-get upgrade
 
 **RASPBERRY PI XWINDOWS INSTALL**
