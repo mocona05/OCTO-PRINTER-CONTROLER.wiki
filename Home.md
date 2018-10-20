@@ -163,38 +163,23 @@ sudo make install
 cd ~
 sudo nano webcam-streamer
 
-`#!/bin/bash`
-
-`Daemon=mjpg_streamer`
-
-`DaemonBase=/usr/local`
-
-`DaemonArgs="-i \"input_uvc.so –f 2 -y\" -o \"output_http.so\""`
-
-`case "" in`
-
-`start)`
-
-`eval LD_LIBRARY_PATH=${DaemonBase}/lib ${DaemonBase}/bin/${Daemon} ${DaemonArgs} >/dev/null 2>&1 &`
-
-`echo ": started"`
-
-`;;`
-`stop)`
-
-`pkill -x ${Daemon}`
-
-`echo ": stopped"`
-
-`;;`
-
-`*)`
-
-`echo "Usage:  {start|stop}" >&2`
-
-`;;`
-
-`Esac`
+`#!/bin/bash`<br>
+`Daemon=mjpg_streamer`<br>
+`DaemonBase=/usr/local`<br>
+`DaemonArgs="-i \"input_uvc.so –f 2 -y\" -o \"output_http.so\""`<br>
+`case "" in`<br>
+`start)`<br>
+`eval LD_LIBRARY_PATH=${DaemonBase}/lib ${DaemonBase}/bin/${Daemon} ${DaemonArgs} >/dev/null 2>&1 &`<br>
+`echo ": started"`<br>
+`;;`<br>
+`stop)`<br>
+`pkill -x ${Daemon}`<br>
+`echo ": stopped"`<br>
+`;;`<br>
+`*)`<br>
+`echo "Usage:  {start|stop}" >&2`<br>
+`;;`<br>
+`Esac`<br>
 
 ![cam02](https://user-images.githubusercontent.com/11598835/47197110-0b70c200-d39f-11e8-9a6b-62b13bd3cda5.png)
 
@@ -204,24 +189,16 @@ sudo mv webcam-streamer /usr/local/bin/
 
 sudo nano ~/.octoprint/config.yaml
 
-`system:`
-  `actions:`
-
-  `- action: streamon`
-
-    `command: sudo /usr/local/bin/webcam-streamer start`
-
-    `confirm: false`
-
-    `name: Start video stream`
-
-  `- action: streamoff`
-
-    `command: sudo /usr/local/bin/webcam-streamer stop`
-
-    `confirm: false`
-
-    `name: Stop video stream`
+`system:`<br>
+  `actions:`<br>
+  `- action: streamon`<br>
+    `command: sudo /usr/local/bin/webcam-streamer start`<br>
+    `confirm: false`<br>
+    `name: Start video stream`<br>
+  `- action: streamoff`<br>
+    `command: sudo /usr/local/bin/webcam-streamer stop`<br>
+    `confirm: false`<br>
+    `name: Stop video stream`<br>
 
     
 ![cam03](https://user-images.githubusercontent.com/11598835/47196496-c303d500-d39b-11e8-927a-436d0f93e258.png)
