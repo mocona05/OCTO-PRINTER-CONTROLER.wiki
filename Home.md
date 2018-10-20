@@ -206,8 +206,7 @@ check at http://<your Raspberry pi's IP>:8080/?action=stream
 
 `sudo nano /etc/rc.local`<br>
 
-usr/local/bin/webcam-streamer start
-
+'usr/local/bin/webcam-streamer start'<br>
 (Just make sure to put it above the line that reads exit 0).
 
 ![cam05](https://user-images.githubusercontent.com/11598835/47196494-c26b3e80-d39b-11e8-9b17-26c75b5c6d32.png)
