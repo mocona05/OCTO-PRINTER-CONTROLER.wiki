@@ -39,22 +39,22 @@ https://www.raspberrypi.org/forums/viewtopic.php?p=890408#p890408
 
 **RASPBERRY PI FIRMWARE UPDATE**
 
-`_sudo rpi-update_`
+`sudo rpi-update`
 
 **RASPBERRY PI UPDATE**
 
-`_sudo apt-get update<br>_`
-`_sudo apt-get upgrade_<br>`
+`sudo apt-get update`<br>
+`sudo apt-get upgrade`<br>
 
 **RASPBERRY PI XWINDOWS INSTALL**
 
-`_sudo apt-get install --no-install-recommends xserver-xorg_<br>`
-`_sudo apt-get install --no-install-recommends xinit_<br>`
-`_sudo apt-get install raspberrypi-ui-mods_<br>`
+`sudo apt-get install --no-install-recommends xserver-xorg`<br>
+`sudo apt-get install --no-install-recommends xinit`<br>
+`sudo apt-get install raspberrypi-ui-mods`<br>
 
 **xwindos auto login & Pi camera setting**
 
-`_sudo raspi-config_<br>`
+`sudo raspi-config`<br>
 3.Boot-option -> B1 Desktop /CLI -> B4 Desktop Autologin
 
 ![rpi-set01](https://user-images.githubusercontent.com/11598835/46899945-6f921280-ced5-11e8-8733-9a8a2dda06f3.png)
@@ -72,47 +72,47 @@ Pi CAMERA SETUP (Raspberry pi camera used)
 https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)#Method_1._Driver_installation
 
 
-`_wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz_<br>`
+`wget https://www.waveshare.com/w/upload/1/1e/LCD-show-180817.tar.gz`<br>
 
 ![consol1](https://user-images.githubusercontent.com/11598835/47189407-5971cf80-d377-11e8-8412-d9e97af0ed27.png)
 
 **DRIVER extractor**
 
-`_tar xvf LCD-show-180817.tar.gz_<br>`
-`_cd LCD-show/_<br>`
-`_chmod 777 LCD35-show_<br>`
-`_./LCD35-show_<br>`
+`tar xvf LCD-show-180817.tar.gz`<br>
+`cd LCD-show/`<br>
+`chmod 777 LCD35-show`<br>
+`./LCD35-show`<br>
 
 
 **HDMI & TOUCH DRIVER INSTALL**
 
 https://www.raspberrypi.org/forums/viewtopic.php?t=175616
 
-`_sudo apt-get install xinput-calibrator_`
+`sudo apt-get install xinput-calibrator`<br>
 
 
 
 **CHROMIUM INSTALL**
 
-`_sudo apt-get install unclutter_<br>`
-`_sudo apt-get install xdotool_<br>`
+`sudo apt-get install unclutter`<br>
+`sudo apt-get install xdotool`<br>
 
 https://raspberrypi.stackexchange.com/questions/374/how-do-i-install-google-chrome
 
 
-`_sudo apt-get install chromium-browser_`
+`sudo apt-get install chromium-browser`<br>
 
 **CHROMIUM AUTO START SETTING**
 
 https://www.raspberrypi.org/forums/viewtopic.php?t=163316
 
-_sudo nano ~/.config/lxsession/LXDE-pi/autostart_<br>
-_sudo -u pi chromium-browser --kiosk --incognito http://127.0.0.1 &_<br>
+`sudo nano ~/.config/lxsession/LXDE-pi/autostart`<br>
+`sudo -u pi chromium-browser --kiosk --incognito http://127.0.0.1 &`<br>
 
 ![consol2](https://user-images.githubusercontent.com/11598835/47189410-5bd42980-d377-11e8-8e6b-21ce026a0bf3.png)
 
 
-_sudo reboot_
+`sudo reboot`
 
 
 connect at http://<your Raspberry pi's IP>
@@ -134,30 +134,31 @@ connect at http://<your Raspberry pi's IP>
 
 https://github.com/jacksonliam/mjpg-streamer/
 
-_sudo apt-get install subversion libjpeg8-dev libav-tools libv4l-dev cmake_<br>
-_git clone https://github.com/jacksonliam/mjpg-streamer.git_<br>
-_cd mjpg-streamer/mjpg-streamer-experimental_<br>
-_export LD_LIBRARY_PATH=._<br>
-_sudo make_
+`sudo apt-get install subversion libjpeg8-dev libav-tools libv4l-dev cmake`<br>
+`git clone https://github.com/jacksonliam/mjpg-streamer.git`<br>
+`cd mjpg-streamer/mjpg-streamer-experimental`<br>
+`export LD_LIBRARY_PATH=.`<br>
+`sudo make`<br>
 
 Connecting camera repeat command.
 
-ls /dev/video* (If you see the / dev / video0, then everything should be fine, go ahead)
+`ls /dev/video*`<br> 
+(If you see the / dev / video0, then everything should be fine, go ahead)
 
 ttps://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration
 
-_sudo ./mjpg_streamer –i "./input_uvc.so –f 2 -y" -o "./output_http.so"_
+`sudo ./mjpg_streamer –i "./input_uvc.so –f 2 -y" -o "./output_http.so"`
 
 check at http://<your Raspberry pi's IP>:8080/?action=stream
 
 ![cam1](https://user-images.githubusercontent.com/11598835/47196489-c1d2a800-d39b-11e8-94b1-75423855fa21.png)
 
-_sudo usermod -a -G video pi_<br>
+`sudo usermod -a -G video pi`<br>
 (to allow user access to a device video, it is necessary to add it to the appropriate group)
 
-_sudo make install_<br>
-_cd ~<br>_
-_sudo nano webcam-streamer_<br>
+`sudo make install`<br>
+`cd ~`<br>
+`sudo nano webcam-streamer`<br>
 
 `#!/bin/bash`<br>
 `Daemon=mjpg_streamer`<br>
@@ -180,9 +181,9 @@ _sudo nano webcam-streamer_<br>
 ![cam02](https://user-images.githubusercontent.com/11598835/47197110-0b70c200-d39f-11e8-9a6b-62b13bd3cda5.png)
 
 
-_sudo chmod +x webcam-streamer_<br>
-_sudo mv webcam-streamer /usr/local/bin/_<br>
-_sudo nano ~/.octoprint/config.yaml_<br>
+`sudo chmod +x webcam-streamer`<br>
+`sudo mv webcam-streamer /usr/local/bin/`<br>
+`sudo nano ~/.octoprint/config.yaml`<br>
 
 `system:`<br>
   `actions:`<br>
@@ -203,14 +204,10 @@ _sudo nano ~/.octoprint/config.yaml_<br>
 
 **Auto start cam**
 
-_sudo nano /etc/rc.local_<br>
+`sudo nano /etc/rc.local`<br>
 
 usr/local/bin/webcam-streamer start
 
 (Just make sure to put it above the line that reads exit 0).
 
 ![cam05](https://user-images.githubusercontent.com/11598835/47196494-c26b3e80-d39b-11e8-9b17-26c75b5c6d32.png)
-
-
-
-
