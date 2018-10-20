@@ -1,7 +1,7 @@
 Welcome to the OCTO-PRINTER-HAT MODULE wiki!
 
 # OCTO-PRINTER TFT-LCD HAT MOUDLE
-3D PRINTER OCTTO PRINTER CONTOLER PCB
+# 3D PRINTER OCTTO PRINTER CONTOLER PCB
 
 
 **1. DC 7~30V INPUT(DC12V or DC24V, 5V 4A OUT**
@@ -163,38 +163,38 @@ sudo make install
 cd ~
 sudo nano webcam-streamer
 
-#!/bin/bash
+`#!/bin/bash`
 
-Daemon=mjpg_streamer
+`Daemon=mjpg_streamer`
 
-DaemonBase=/usr/local
+`DaemonBase=/usr/local`
 
-DaemonArgs="-i \"input_uvc.so –f 2 -y\" -o \"output_http.so\""
+`DaemonArgs="-i \"input_uvc.so –f 2 -y\" -o \"output_http.so\""`
 
-case "$1" in
+`case "" in`
 
-start)
+`start)`
 
-eval LD_LIBRARY_PATH=${DaemonBase}/lib ${DaemonBase}/bin/${Daemon} ${DaemonArgs} >/dev/null 2>&1 &
+`eval LD_LIBRARY_PATH=${DaemonBase}/lib ${DaemonBase}/bin/${Daemon} ${DaemonArgs} >/dev/null 2>&1 &`
 
-echo "$0: started"
+`echo ": started"`
 
-;;
-stop)
+`;;`
+`stop)`
 
-pkill -x ${Daemon}
+`pkill -x ${Daemon}`
 
-echo "$0: stopped"
+`echo ": stopped"`
 
-;;
+`;;`
 
-*)
+`*)`
 
-echo "Usage: $0 {start|stop}" >&2
+`echo "Usage:  {start|stop}" >&2`
 
-;;
+`;;`
 
-Esac
+`Esac`
 
 ![cam02](https://user-images.githubusercontent.com/11598835/47197110-0b70c200-d39f-11e8-9a6b-62b13bd3cda5.png)
 
@@ -204,25 +204,25 @@ sudo mv webcam-streamer /usr/local/bin/
 
 sudo nano ~/.octoprint/config.yaml
 
-system:
+`system:`
 
-  actions:
+  `actions:`
   
-  - action: streamon
+  `- action: streamon`
   
-    command: sudo /usr/local/bin/webcam-streamer start
+    `command: sudo /usr/local/bin/webcam-streamer start`
     
-    confirm: false
+    `confirm: false`
     
-    name: Start video stream
+    `name: Start video stream`
     
-  - action: streamoff
+  `- action: streamoff`
   
-    command: sudo /usr/local/bin/webcam-streamer stop
+    `command: sudo /usr/local/bin/webcam-streamer stop`
     
-    confirm: false
+    `confirm: false`
     
-    name: Stop video stream
+    `name: Stop video stream`
     
 ![cam03](https://user-images.githubusercontent.com/11598835/47196496-c303d500-d39b-11e8-927a-436d0f93e258.png)
 
