@@ -1,8 +1,8 @@
-**USB CAM Install(Option)**
-reference materials
+**USB CAM Install(Option)**<br>
+reference materials<br>
 https://cafe.naver.com/makerfac/43657
 
-https://github.com/jacksonliam/mjpg-streamer/
+https://github.com/jacksonliam/mjpg-streamer/<br>
 `sudo apt-get install subversion libjpeg8-dev libav-tools libv4l-dev cmake`<br>
 `git clone https://github.com/jacksonliam/mjpg-streamer.git`<br>
 `cd mjpg-streamer/mjpg-streamer-experimental`<br>
