@@ -78,7 +78,7 @@ https://raspberrypi.stackexchange.com/questions/374/how-do-i-install-google-chro
 
 https://www.raspberrypi.org/forums/viewtopic.php?t=163316
 
-`sudo nano ~/.config/lxsession/LXDE-pi/autostart`<br>
+`sudo nano /etc/xdg/lxsession/LXDE-pi/autostart`<br>
 `sudo -u pi chromium-browser --kiosk --incognito http://127.0.0.1 &`<br>
 
 ![consol2](https://user-images.githubusercontent.com/11598835/47189410-5bd42980-d377-11e8-8e6b-21ce026a0bf3.png)
