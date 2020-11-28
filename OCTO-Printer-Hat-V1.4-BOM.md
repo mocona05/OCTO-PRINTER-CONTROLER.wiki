@@ -1,5 +1,5 @@
 			
-![V1 4 BOM](https://user-images.githubusercontent.com/11598835/100497640-30e87080-31a0-11eb-8941-dc41d2124202.png)
+![V1 4 BOM](https://user-images.githubusercontent.com/11598835/100497681-7442df00-31a0-11eb-8695-c1b8559bdd97.png)
 
 ![OCTO Controler v1 4](https://user-images.githubusercontent.com/11598835/100496783-32af3580-319a-11eb-8e72-0e0d152ebb26.png)
 
