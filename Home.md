@@ -12,8 +12,8 @@ Welcome to the OCTO-PRINTER-HAT MODULE wiki!
 **4. Raspberry SPI INTERFACE TFT-LCD & TOUCH SUPPORT**
 
 
-![v1 2_sch](https://user-images.githubusercontent.com/11598835/46899833-a0714800-ced3-11e8-9eae-bbafdd31d3e1.png)
-![pcb_v1 2](https://user-images.githubusercontent.com/11598835/46899834-a2d3a200-ced3-11e8-92eb-150ee3ae9a74.png)
+![OCTO Controler v1 4_PCB](https://user-images.githubusercontent.com/11598835/100496782-317e0880-319a-11eb-8f71-3228b08ca7c2.png)
+![OCTO Controler v1 4](https://user-images.githubusercontent.com/11598835/100496783-32af3580-319a-11eb-8e72-0e0d152ebb26.png)
 
 ![v1 1_01](https://user-images.githubusercontent.com/11598835/46874394-075f1480-ce74-11e8-8775-5a9fb0a5c464.png)
 LCD module Pi TFT 3.5 inch (320*480) Touchscreen Display Module
