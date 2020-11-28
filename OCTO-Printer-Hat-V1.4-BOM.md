@@ -1,7 +1,7 @@
 			
 ![V1 4 BOM](https://user-images.githubusercontent.com/11598835/100497457-1792f480-319f-11eb-9236-b4d1115587f1.png)
 
-![v1 2_sch](https://user-images.githubusercontent.com/11598835/46899833-a0714800-ced3-11e8-9eae-bbafdd31d3e1.png)
+![OCTO Controler v1 4](https://user-images.githubusercontent.com/11598835/100496783-32af3580-319a-11eb-8e72-0e0d152ebb26.png)
 
 ## PART LIST LINK
 
